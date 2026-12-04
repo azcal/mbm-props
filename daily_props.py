@@ -402,7 +402,7 @@ def run(day_str):
                 skipped += 1
                 continue
             body = [f"{day.isoformat()}  {str(r.athlete_display_name)[:22]}  "
-                    f"{r.matchup}  {MARKET_TAG} forecast {r.median:.0f}"]
+                    f"{r.matchup} ({day:%a})  {MARKET_TAG} forecast {r.median:.0f}"]
             for L, p in lad:
                 if BF.min_odds(p) >= BF.PRICE_FLOOR and p >= 0.20:
                     body.append(f"    over {L:.1f}   {p:>5.1%}  "
