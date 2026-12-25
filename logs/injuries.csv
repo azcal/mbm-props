@@ -4444,8 +4444,19 @@ date,league,athlete_id,player,team,status
 2026-12-23,NBA,4997537,Tristan Vukcevic,WSH,Out
 2026-12-23,NBA,4606840,Jamir Watkins,WSH,Out
 2026-12-25,NBA,4702745,Amari Williams,BOS,Out
+2026-12-25,NBA,2528426,Jordan Clarkson,NY,Out
+2026-12-25,NBA,5289900,Mohamed Diawara,NY,Out
+2026-12-25,NBA,4431823,Miles McBride,NY,Out
+2026-12-25,NBA,3914044,Landry Shamet,NY,Out
+2026-12-25,NBA,5105637,Adem Bona,PHI,Day-To-Day
+2026-12-25,NBA,1966,LeBron James,PHI,Day-To-Day
+2026-12-25,NBA,5105337,Maliq Brown,SA,Day-To-Day
+2026-12-25,NBA,4066259,De'Aaron Fox,SA,Out
+2026-12-25,NBA,4395723,Keldon Johnson,SA,Out
+2026-12-25,NBA,5101845,Jayden Quaintance,SA,Out
 2026-12-25,NBA,4698719,Trevon Brazile,DEN,Out
 2026-12-25,NBA,3978,DeMar DeRozan,DEN,Out
+2026-12-25,NBA,4066648,Rui Hachimura,DEN,Out
 2026-12-25,NBA,4592427,Spencer Jones,DEN,Out
 2026-12-25,NBA,6430,Jimmy Butler III,GS,Out
 2026-12-25,NBA,3975,Stephen Curry,GS,Day-To-Day
@@ -4458,23 +4469,13 @@ date,league,athlete_id,player,team,status
 2026-12-25,NBA,3934673,Donte DiVincenzo,MIN,Out
 2026-12-25,NBA,4594268,Anthony Edwards,MIN,Out
 2026-12-25,NBA,4592492,Bones Hyland,MIN,Out
-2026-12-25,NBA,4433247,Jonathan Kuminga,MIN,Day-To-Day
+2026-12-25,NBA,4433247,Jonathan Kuminga,MIN,Out
 2026-12-25,NBA,4432847,Terrence Shannon Jr.,MIN,Out
-2026-12-25,NBA,2528426,Jordan Clarkson,NY,Out
-2026-12-25,NBA,5289900,Mohamed Diawara,NY,Out
-2026-12-25,NBA,4431823,Miles McBride,NY,Out
-2026-12-25,NBA,3914044,Landry Shamet,NY,Out
 2026-12-25,NBA,4433255,Chet Holmgren,OKC,Out
 2026-12-25,NBA,4900671,Ajay Mitchell,OKC,Out
 2026-12-25,NBA,5061603,Thomas Sorber,OKC,Out
 2026-12-25,NBA,4683692,Cason Wallace,OKC,Out
 2026-12-25,NBA,4593803,Jalen Williams,OKC,Out
 2026-12-25,NBA,4432823,Jaylin Williams,OKC,Out
-2026-12-25,NBA,5105637,Adem Bona,PHI,Day-To-Day
 2026-12-25,NBA,3059318,Joel Embiid,PHI,Out
 2026-12-25,NBA,4871141,Ariel Hukporti,PHI,Out
-2026-12-25,NBA,1966,LeBron James,PHI,Day-To-Day
-2026-12-25,NBA,5105337,Maliq Brown,SA,Day-To-Day
-2026-12-25,NBA,4066259,De'Aaron Fox,SA,Out
-2026-12-25,NBA,4395723,Keldon Johnson,SA,Out
-2026-12-25,NBA,5101845,Jayden Quaintance,SA,Out
