@@ -4683,6 +4683,7 @@ date,league,athlete_id,player,team,status
 2026-12-28,NBA,4431684,Trayce Jackson-Davis,TOR,Out
 2026-12-28,NBA,6450,Kawhi Leonard,TOR,Out
 2026-12-28,NBA,4411057,Kevin McCullar Jr.,TOR,Day-To-Day
+2026-12-29,NBA,4066211,Robert Williams III,POR,Day-To-Day
 2026-12-29,NBA,4712863,Mouhamed Gueye,ATL,Out
 2026-12-29,NBA,4701230,Jalen Johnson,ATL,Out
 2026-12-29,NBA,4280151,Corey Kispert,ATL,Day-To-Day
@@ -4712,7 +4713,7 @@ date,league,athlete_id,player,team,status
 2026-12-29,NBA,4432170,Isaiah Jackson,LAC,Out
 2026-12-29,NBA,5075626,Baba Miller,LAC,Day-To-Day
 2026-12-29,NBA,4396818,Jordan Miller,LAC,Out
-2026-12-29,NBA,5113969,Cameron Carr,LAL,Day-To-Day
+2026-12-29,NBA,5113969,Cameron Carr,LAL,Out
 2026-12-29,NBA,3945274,Luka Doncic,LAL,Day-To-Day
 2026-12-29,NBA,5105550,GG Jackson,MEM,Out
 2026-12-29,NBA,4065733,Ty Jerome,MEM,Out
@@ -4737,14 +4738,14 @@ date,league,athlete_id,player,team,status
 2026-12-29,NBA,5214637,Noah Penda,ORL,Out
 2026-12-29,NBA,5239561,Jase Richardson,ORL,Out
 2026-12-29,NBA,4566434,Franz Wagner,ORL,Out
+2026-12-29,NBA,3059318,Joel Embiid,PHI,Day-To-Day
 2026-12-29,NBA,4871141,Ariel Hukporti,PHI,Out
 2026-12-29,NBA,1966,LeBron James,PHI,Day-To-Day
 2026-12-29,NBA,5105565,Donovan Clingan,POR,Day-To-Day
 2026-12-29,NBA,4578893,Vit Krejci,POR,Out
 2026-12-29,NBA,6606,Damian Lillard,POR,Out
 2026-12-29,NBA,4914336,Shaedon Sharpe,POR,Out
-2026-12-29,NBA,4066211,Robert Williams III,POR,Day-To-Day
-2026-12-29,NBA,4395650,Leaky Black,SAC,Day-To-Day
+2026-12-29,NBA,4395650,Leaky Black,SAC,Out
 2026-12-29,NBA,4594327,Keegan Murray,SAC,Out
 2026-12-29,NBA,3907387,Ben Simmons,SAC,Out
 2026-12-29,NBA,5105337,Maliq Brown,SA,Day-To-Day
