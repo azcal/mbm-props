@@ -4757,26 +4757,37 @@ date,league,athlete_id,player,team,status
 2026-12-29,NBA,3134916,Jordan McLaughlin,SA,Day-To-Day
 2026-12-29,NBA,5101845,Jayden Quaintance,SA,Out
 2026-12-29,NBA,5104157,Victor Wembanyama,SA,Day-To-Day
-2026-12-30,NBA,4433188,Devin Carter,BOS,Day-To-Day
+2026-12-30,NBA,4433621,Jalen Duren,DET,Out
+2026-12-30,NBA,3914044,Landry Shamet,NY,Day-To-Day
+2026-12-30,NBA,3917376,Jaylen Brown,PHI,Out
+2026-12-30,NBA,4433188,Devin Carter,BOS,Out
+2026-12-30,NBA,4278067,Nic Claxton,CHI,Day-To-Day
+2026-12-30,NBA,4066650,Zach Collins,CHI,Day-To-Day
 2026-12-30,NBA,4397189,Jalen Smith,CHI,Out
 2026-12-30,NBA,3908845,John Collins,DET,Out
 2026-12-30,NBA,4432166,Cade Cunningham,DET,Out
-2026-12-30,NBA,4433621,Jalen Duren,DET,Out
+2026-12-30,NBA,5037878,Ugonna Onyenso,DET,Day-To-Day
 2026-12-30,NBA,2990962,Taurean Prince,DET,Out
 2026-12-30,NBA,4397882,Tolu Smith,DET,Day-To-Day
 2026-12-30,NBA,6430,Jimmy Butler III,GS,Out
 2026-12-30,NBA,3975,Stephen Curry,GS,Out
 2026-12-30,NBA,6583,Anthony Davis,GS,Out
 2026-12-30,NBA,4066436,De'Anthony Melton,GS,Out
+2026-12-30,NBA,3134903,Gary Payton II,GS,Day-To-Day
 2026-12-30,NBA,4897262,Will Richard,GS,Day-To-Day
-2026-12-30,NBA,4433192,Tari Eason,HOU,Out
-2026-12-30,NBA,4397136,Saddiq Bey,NO,Day-To-Day
+2026-12-30,NBA,3202,Kevin Durant,HOU,Out
+2026-12-30,NBA,4433192,Tari Eason,HOU,Day-To-Day
+2026-12-30,NBA,5105553,Julian Phillips,HOU,Day-To-Day
+2026-12-30,NBA,4871144,Alperen Sengun,HOU,Day-To-Day
+2026-12-30,NBA,2991230,Fred VanVleet,HOU,Out
+2026-12-30,NBA,4397136,Saddiq Bey,NO,Out
+2026-12-30,NBA,4278104,Michael Porter Jr.,NO,Out
 2026-12-30,NBA,5289900,Mohamed Diawara,NY,Out
 2026-12-30,NBA,4431823,Miles McBride,NY,Out
 2026-12-30,NBA,4838721,Tyler Nickel,NY,Day-To-Day
-2026-12-30,NBA,3914044,Landry Shamet,NY,Day-To-Day
-2026-12-30,NBA,3917376,Jaylen Brown,PHI,Out
+2026-12-30,NBA,3059318,Joel Embiid,PHI,Out
 2026-12-30,NBA,4871141,Ariel Hukporti,PHI,Out
+2026-12-30,NBA,1966,LeBron James,PHI,Out
 2026-12-30,NBA,3155526,Dillon Brooks,PHX,Out
 2026-12-30,NBA,5041953,Koa Peat,PHX,Out
 2026-12-30,NBA,4701232,Mark Williams,PHX,Out
@@ -4787,13 +4798,15 @@ date,league,athlete_id,player,team,status
 2026-12-30,NBA,4411057,Kevin McCullar Jr.,TOR,Day-To-Day
 2026-12-30,NBA,4395724,Immanuel Quickley,TOR,Day-To-Day
 2026-12-30,NBA,4432811,Josh Green,UTAH,Out
+2026-12-30,NBA,4397077,Jaxson Hayes,UTAH,Day-To-Day
 2026-12-30,NBA,3102530,Jusuf Nurkic,UTAH,Out
 2026-12-30,NBA,5041955,Darryn Peterson,UTAH,Out
 2026-12-30,NBA,4432907,Justin Champagnie,WSH,Out
-2026-12-30,NBA,5174563,Kyshawn George,WSH,Day-To-Day
-2026-12-30,NBA,6589,Draymond Green,WSH,Day-To-Day
+2026-12-30,NBA,5174563,Kyshawn George,WSH,Out
+2026-12-30,NBA,6589,Draymond Green,WSH,Out
 2026-12-30,NBA,4432171,Moses Moody,WSH,Out
+2026-12-30,NBA,5105841,Felix Okpara,WSH,Day-To-Day
 2026-12-30,NBA,3102531,Kristaps Porzingis,WSH,Out
-2026-12-30,NBA,5144126,Will Riley,WSH,Day-To-Day
+2026-12-30,NBA,5144126,Will Riley,WSH,Out
 2026-12-30,NBA,4997537,Tristan Vukcevic,WSH,Out
 2026-12-30,NBA,4606840,Jamir Watkins,WSH,Out
